@@ -1,0 +1,171 @@
+# Content 
+
+*A 100-section journey to understand Large Language Models through code*
+
+#### Chapter 1. Foundations of C and the Mind of Machines (1–10)
+
+Learn the grammar of computation — how memory, logic, and structure give life to code.
+
+1. What is a Large Language Model?
+2. Why C? A Minimalist Language for a Maximal Idea
+3. Hello, World of Tokens
+4. Variables and Memory in the Machine
+5. Loops, Logic, and Thinking in Steps
+6. Functions as Thought Units
+7. Arrays and Data Flow
+8. Structs: Building Blocks of Abstraction
+9. Pointers and the Shape of Memory
+10. From Syntax to Semantics — Code as Concept
+
+
+
+#### Chapter 2. From Characters to Tokens (11–20)
+
+Bridge human language and machine symbols by understanding tokenization.
+
+11. Text as Data
+12. ASCII, UTF-8, and Encodings
+13. Splitting Text: The Tokenizer’s First Job
+14. Vocabulary and Lookup Tables
+15. Counting Words, Counting Worlds
+16. Hash Maps and String Tables
+17. Byte-Pair Encoding (BPE) Basics
+18. Implementing a Toy Tokenizer in C
+19. Loading Token Data from Files
+20. Testing Your Tokenizer
+
+
+
+#### Chapter 3. Mathematics Beneath Language (21–30)
+
+Every neural network runs on math. Learn the linear algebra behind the magic.
+
+21. Numbers and Floats in C
+22. Vectors as Thoughts
+23. Matrices as Maps
+24. Multiplication: Combining Ideas
+25. Dot Products and Similarity
+26. Transpose and Transform
+27. From Math to Code: Implementing Matmul
+28. Memory Layout: Row vs Column Major
+29. BLAS and Efficiency in C
+30. Building a Minimal Linear Algebra Library
+
+
+
+#### Chapter 4. From Data to Representation (31–40)
+
+Turn discrete tokens into dense meaning — embeddings.
+
+31. The Idea of Embeddings
+32. Arrays as Lookup Tables
+33. Embedding Matrices in Memory
+34. Sampling and Initialization
+35. Forward Pass: Fetching Embeddings
+36. Normalization and Scaling
+37. Visualizing Word Vectors
+38. Cosine Similarity in C
+39. Saving and Loading Embedding Weights
+40. Integrating Embeddings with Tokens
+
+
+
+#### Chapter 5. Layers of Thought — The Transformer Block (41–50)
+
+Dissect the transformer, layer by layer.
+
+41. Anatomy of a Transformer
+42. Attention: Focusing on What Matters
+43. Query, Key, Value: The Triad
+44. Scaled Dot-Product Attention
+45. Softmax: Turning Scores into Probabilities
+46. Multi-Head Attention
+47. Residual Connections and Layer Norm
+48. Feedforward Networks in Transformers
+49. Composing the Transformer Block in C
+50. Debugging Forward Passes
+
+
+
+#### Chapter 6. The Language Model in Action (51–60)
+
+Put it all together into a model that predicts the next token.
+
+51. The Architecture of llm.c
+52. Forward Pass Walkthrough
+53. Sampling Next Tokens
+54. Temperature and Randomness
+55. Greedy vs Top-k Sampling
+56. Building a REPL Chat Interface
+57. Memory Footprint and Optimization
+58. Profiling and Performance
+59. Precision Tradeoffs (float16, float32)
+60. Running the Model Step by Step
+
+
+
+#### Chapter 7. Training from Scratch (61–70)
+
+Teach your model by showing it patterns.
+
+61. Data Preparation and Batching
+62. Gradient Descent in C
+63. Derivatives and Chain Rule
+64. Backpropagation Through Linear Layers
+65. Backpropagation Through Attention
+66. Weight Updates
+67. Loss Functions: Cross-Entropy
+68. Optimizers: SGD and Adam
+69. Tiny Training Loop in C
+70. Watching Loss Fall — or Not
+
+
+
+#### Chapter 8. Files, Formats, and Checkpoints (71–80)
+
+Understand how models save, load, and share knowledge.
+
+71. Model Parameters as Files
+72. Binary Formats and Endianness
+73. Reading and Writing Tensors
+74. Storing Model Metadata
+75. Reproducibility and Seeds
+76. Saving Training Checkpoints
+77. Loading Pretrained Weights
+78. Inspecting Model Files
+79. Using mmap for Fast Loading
+80. Versioning and Compatibility
+
+
+
+#### Chapter 9. Building Tools Around llm.c (81–90)
+
+Make your C LLM useful in practice.
+
+81. Command-Line Interface
+82. Interactive Mode
+83. Logging and Debug Output
+84. Timing and Benchmarking
+85. Visualizing Weights
+86. Embedding Visualization Tools
+87. Token Heatmaps
+88. Adding a Config System
+89. Extending with Plugins
+90. Wrapping C in Python for Experiments
+
+
+
+#### Chapter 10. From Toy to Real — Scaling Up and Beyond (91–100)
+
+Dream bigger — go from understanding to building your own.
+
+91. Comparing llm.c with GPT-2 and GPT-3
+92. Scaling Laws in LLMs
+93. Memory and Compute Requirements
+94. Quantization for Edge Devices
+95. Distributed Training Basics
+96. Interfacing with CUDA and GPUs
+97. Building C-based Libraries for ML
+98. Porting llm.c to Other Languages
+99. Reading Research Papers in Practice
+100. What’s Next — Your Own Tiny LLM
